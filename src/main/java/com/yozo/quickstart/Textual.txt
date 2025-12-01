@@ -1,0 +1,17 @@
+ : definition    , and      :: contains        | or         ,, then      - definitions of pre included term
+
+
+Maven : it helps programmers manage their projects and all the things they need to build their programs
+
+command :  mvnw [options] [goals] [phases]
+
+mvnw phases :: clean | default | site
+-clean : removed temporary directories and files, pre-clean : hook for before cleaning ,, clean : does the actual cleaning ,, post-clean
+-default : where the most useful goals live
+-site : where documentation is generated
+
+nvm [default] : compile ,, test ,, package ,, verify
+-compile : compiles your code into bytecode
+-test    : runs unit test
+-package : creates a jar or war file
+-verify  : runs checks and integration tests
