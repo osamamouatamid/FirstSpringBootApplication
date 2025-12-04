@@ -15,3 +15,45 @@ nvm [default] : compile ,, test ,, package ,, verify
 -test    : runs unit test
 -package : creates a jar or war file
 -verify  : runs checks and integration tests
+
+
+-unit test : small, automated pieces of code written by developers to verify that a specific, isolated function or method within a larger application works as expected
+
+The structure :
+        ----------------------
+        |    The App         |
+        |        |           |
+        |  Spring Boot       |
+        |        |           |
+        |  Spring Framework  |
+        |        |           |
+        |  Language Core Lib |
+        ----------------------
+
+-Spring framework : highly configurable, and has 3 layers : Presentation, Service, Persistence
+                    -Presentation : Handles user interactions (UI or API calls), adapter between different API types
+                    -Service      : Contains the business logic of the application.
+                    -Persistence  : Entities used to Handle interactions with Database , Entities use 2 Patterns : Repositories , DAOs
+
+Interfaces : An interface is a contract that defines method signatures without implementation, allowing multiple classes to provide their own behavior while enabling other classes to depend on the interface rather than specific implementations.
+
+          +------------------+
+          |  Main Class      |  <-- depends on
+          +------------------+
+                   |
+                   v
+          +------------------+
+          |   Interface      |  <-- defines method signatures
+          +------------------+
+           ^                ^
+           |                |
++----------------+   +----------------+
+| ConcreteClass1 |   | ConcreteClass2 |  <-- implement the interface
++----------------+   +----------------+
+
+
+Dependency injection : when multiple small, focused classes are injected into a larger main class to perform tasks, making it easy to swap or test each small class independently.
+beans = ConcreteClasses
+
+
+
